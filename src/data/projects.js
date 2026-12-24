@@ -8,7 +8,24 @@ export const projects = [
     tech: ["React Native", "TypeScript", "Expo", "Supabase", "Figma"],
     description:
       "Features an interactive heritage map, QR-based passport collection, events information, and achievement tracking. I helped define the core features, helped create the initial UI screens in Figma, tested features and buttons, reported bugs to the dev team, and took part in the ISO 25010 evaluation.",
-    images: [],
+    images: [
+        "/screenshots/lakbay-cavite/map1.png",
+        "/screenshots/lakbay-cavite/map2.png",
+        "/screenshots/lakbay-cavite/site1.png",
+        "/screenshots/lakbay-cavite/site2.png",
+        "/screenshots/lakbay-cavite/site3.png",
+        "/screenshots/lakbay-cavite/info1.png",
+        "/screenshots/lakbay-cavite/info2.png",
+        "/screenshots/lakbay-cavite/info3.png",
+        "/screenshots/lakbay-cavite/itinerary1.png",
+        "/screenshots/lakbay-cavite/itinerary2.png",
+        "/screenshots/lakbay-cavite/itinerary3.png",
+        "/screenshots/lakbay-cavite/passport1.png",
+        "/screenshots/lakbay-cavite/passport2.png",
+        "/screenshots/lakbay-cavite/festivals.png",
+        "/screenshots/lakbay-cavite/rewards.png",
+        "/screenshots/lakbay-cavite/settings.png"
+    ],
     links: { github: null, live: null },
   },
   {
