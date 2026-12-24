@@ -72,25 +72,31 @@ export default function Home() {
             <h2>Certifications & Badges</h2>
             <div className="cert-grid">
                 {certifications.map((c) => {
-                    const content = (
-                    <>
-                        {c.image && <img src={c.image} alt={c.title} className="cert-img" />}
+                    const body = (
                         <div className="cert-body">
-                            <span className="cert-meta">
-                                <span className="badge">{c.type}</span>
-                                <span>{c.year}</span>
-                            </span>
-                            <strong>{c.title}</strong>
-                            <span className="issuer">{c.issuer}</span>
+                        <span className="cert-meta">
+                            <span className="badge">{c.type}</span>
+                            <span>{c.year}</span>
+                        </span>
+                        <strong>{c.title}</strong>
+                        <span className="issuer">{c.issuer}</span>
                         </div>
-                    </>
                     );
+
                     return c.link ? (
                         <a key={c.title} href={c.link} target="_blank" rel="noreferrer" className="cert-card">
-                            {content}
+                        {c.image && <img src={c.image} alt={c.title} className="cert-img" />}
+                        {body}
                         </a>
                     ) : (
-                        <div key={c.title} className="cert-card">{content}</div>
+                        <div key={c.title} className="cert-card">
+                        {c.image && (
+                            <a href={c.image} target="_blank" rel="noreferrer" className="cert-img-link">
+                            <img src={c.image} alt={c.title} className="cert-img" />
+                            </a>
+                        )}
+                        {body}
+                        </div>
                     );
                 })}
             </div>

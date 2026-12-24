@@ -21,7 +21,14 @@ export const projects = [
     description:
       "Aggregates scholarships, internships, hackathons, certifications, and tech events. The AI-assisted prototype has search and filtering. It is not yet deployed, and bookmarking and application tracking are planned for future versions.",
     images: [
-        
+        "/screenshots/student-hub/home1.png",
+        "/screenshots/student-hub/home2.png",
+        "/screenshots/student-hub/explore1.png",
+        "/screenshots/student-hub/explore2.png",
+        "/screenshots/student-hub/explore3.png",
+        "/screenshots/student-hub/saved1.png",
+        "/screenshots/student-hub/detail1.png",
+        "/screenshots/student-hub/detail2.png",
     ],
     links: { github: null, live: null },
   },

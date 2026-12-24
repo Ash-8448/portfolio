@@ -46,7 +46,9 @@ export default function ProjectDetail() {
       {project.images.length > 0 ? (
         <div className="gallery">
           {project.images.map((src) => (
-            <img key={src} src={src} alt={`${project.title} screenshot`} />
+            <a key={src} href={src} target="_blank" rel="noreferrer">
+              <img src={src} alt={`${project.title} screenshot`} />
+            </a>
           ))}
         </div>
       ) : (

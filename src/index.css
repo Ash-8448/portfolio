@@ -160,3 +160,12 @@ footer { text-align: center; color: var(--muted); padding: 2rem 1rem; border-top
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.cert-img-link {
+  display: block;
+}
+
+.cert-img,
+.gallery img {
+  cursor: zoom-in;
+}
