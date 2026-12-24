@@ -90,7 +90,12 @@ export const projects = [
     tech: ["PHP", "HTML", "CSS", "MySQL"],
     description:
       "A feedback system with basic encryption. I helped implement secure handling of user inputs and passwords and focused on front-end development and interface design.",
-    images: [],
+    images: [
+        "/screenshots/feedback/login.png",
+        "/screenshots/feedback/signup.png",
+        "/screenshots/feedback/admin2.png",
+        "/screenshots/feedback/admin.png"
+    ],
     links: { github: null, live: null },
   },
 ];
