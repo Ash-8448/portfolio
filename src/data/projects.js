@@ -59,7 +59,26 @@ export const projects = [
     tech: ["Bootstrap", "PHP", "HTML", "CSS", "MySQL"],
     description:
       "I implemented UI components and page layouts and worked with teammates on responsive, accessible pages.",
-    images: [],
+    images: [
+        "/screenshots/erp-sales/login.png",
+        "/screenshots/erp-sales/home1.png",
+        "/screenshots/erp-sales/home2.png",
+        "/screenshots/erp-sales/products1.png",
+        "/screenshots/erp-sales/products2.png",
+        "/screenshots/erp-sales/order1.png",
+        "/screenshots/erp-sales/cart1.png",
+        "/screenshots/erp-sales/cart2.png",
+        "/screenshots/erp-sales/checkout1.png",
+        "/screenshots/erp-sales/checkout2.png",
+        "/screenshots/erp-sales/transaction1.png",
+        "/screenshots/erp-sales/transaction2.png",
+        "/screenshots/erp-sales/transac-details1.png",
+        "/screenshots/erp-sales/active1.png",
+        "/screenshots/erp-sales/settings.png",
+        "/screenshots/erp-sales/help.png",
+        "/screenshots/erp-sales/account1.png",
+        "/screenshots/erp-sales/account2.png"
+    ],
     links: { github: null, live: null },
   },
   {
