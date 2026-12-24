@@ -73,7 +73,7 @@ export const projects = [
     status: "Academic project",
     summary: "Responsive e-commerce site built with a team.",
     role: "UI components and page layouts",
-    tech: ["Bootstrap", "PHP", "HTML", "CSS", "MySQL"],
+    tech: ["Bootstrap", "PHP", "HTML", "CSS", "MySQL", "Figma"],
     description:
       "I implemented UI components and page layouts and worked with teammates on responsive, accessible pages.",
     images: [
@@ -104,7 +104,7 @@ export const projects = [
     status: "Academic project",
     summary: "Web feedback system with basic encryption.",
     role: "Front-end and interface design",
-    tech: ["PHP", "HTML", "CSS", "MySQL"],
+    tech: ["MongoDB", "Express", "React", "Node", "Figma"],
     description:
       "A feedback system with basic encryption. I helped implement secure handling of user inputs and passwords and focused on front-end development and interface design.",
     images: [
